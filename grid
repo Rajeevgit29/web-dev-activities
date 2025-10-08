@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            background-color: bisque;
+            margin: 40px;
+            
+            
+        }
+        .container {
+            display: grid;
+            grid-template-columns:repeat(3,  2fr )  ;
+            grid-template-rows: 1fr 1fr 1fr;
+            background-color:blue;
+            height:1000px;
+            width: 1200px;
+            /* row-gap: 10px;
+            column-gap: 10px; */
+             grid-template-areas:width;
+           
+           
+        }
+        .box {
+            /* margin: 10px; */
+            height: auto;
+            background-color: burlywood;
+            margin-top:0px;
+            border-radius: 5%;
+            
+           
+        }
+        #box1 {
+            background-color: black;
+            grid-column: 1/4;
+            grid-row: 1/1;
+            margin-bottom: 0px;
+            margin-top: 40px;
+        }
+        #box2 {
+           background-color: aquamarine;
+           grid-row:2/4;
+           margin-top:0px;
+        }
+        #box3 {
+            background-color: red;
+            grid-row: 2/3;
+            margin: 0px;
+            margin-top:0px;
+           
+        }
+        #box4 {
+            background-color:yellow;
+            grid-row: 3/3;
+            margin: 0px;
+            margin-top:0px;
+            margin-bottom: 40px;
+        }
+
+    
+        #box5 {
+           background-color:darkgray;
+           grid-row:2/4;
+           margin-top:0px;
+        }
+    </style>
+    
+</head>
+<body>
+    <div class="container">
+        <div class="box" id="box1"></div>
+        <div class="box" id="box2"></div>
+        <div class="box" id="box3"></div>
+        <div class="box" id="box4"></div>
+        <div class="box" id="box5"></div>
+        
+
+
+
+    </div>
+</body>
+</html>
